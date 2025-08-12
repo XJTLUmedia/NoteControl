@@ -1,0 +1,7 @@
+=== API COMPREHENSIVE TEST ERROR LOG ===
+Test started at: 2025-07-17 15:58:39
+===================================================
+[15:58:39] health | GET /health  | Status: 0 | Type: UNKNOWN_ERROR | Critical: false
+  Error: Get "http://127.0.0.1:8080/health": dial tcp 127.0.0.1:8080: connectex: No connection could be made because the target machine actively refused it.
+
+CRITICAL: Authentication failed - cannot proceed with testing

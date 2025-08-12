@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Environmental Protection",
+    "slug": "environmental-protection"
+  },
+  {
+    "id": 2,
+    "name": "Healthcare",
+    "slug": "healthcare"
+  },
+  {
+    "id": 3,
+    "name": "Transportation",
+    "slug": "transportation"
+  }
+]

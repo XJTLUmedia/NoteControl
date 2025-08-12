@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "title": "Environmental Protection Regulation",
+    "abstract": "New environmental protection standards for industrial facilities",
+    "content": "This regulation establishes new standards for environmental protection...",
+    "type": "rule",
+    "status": "published",
+    "agency_id": "1",
+    "agency": "Environmental Protection Agency",
+    "category_ids": [
+      "1"
+    ],
+    "accepts_comments": true,
+    "comment_due_date": "2024-03-15",
+    "comment_instructions": "Submit comments via regulations.gov",
+    "docket_number": "EPA-HQ-OAR-2024-0001",
+    "effective_date": "2024-03-15",
+    "fr_document_number": "2024-00001",
+    "publication_date": "2024-01-15",
+    "termination_date": "",
+    "created_at": "2024-01-15T10:00:00Z",
+    "view_count": 150
+  },
+  {
+    "id": 2,
+    "title": "Healthcare Policy Update",
+    "abstract": "Updated healthcare policies for improved patient care",
+    "content": "New healthcare policies to improve patient care...",
+    "type": "notice",
+    "status": "published",
+    "agency_id": "2",
+    "agency": "Department of Health",
+    "category_ids": [
+      "2"
+    ],
+    "accepts_comments": false,
+    "comment_due_date": "",
+    "comment_instructions": "",
+    "docket_number": "HHS-2024-0001",
+    "effective_date": "2024-02-01",
+    "fr_document_number": "2024-00002",
+    "publication_date": "2024-01-14",
+    "termination_date": "",
+    "created_at": "2024-01-14T14:30:00Z",
+    "view_count": 89
+  },
+  {
+    "id": 3,
+    "title": "Transportation Safety Guidelines",
+    "abstract": "Updated safety guidelines for transportation systems",
+    "content": "Updated safety guidelines for transportation systems...",
+    "type": "proposed_rule",
+    "status": "public_inspection",
+    "agency_id": "3",
+    "agency": "Department of Transportation",
+    "category_ids": [
+      "3"
+    ],
+    "accepts_comments": true,
+    "comment_due_date": "2024-04-01",
+    "comment_instructions": "Comments must include supporting documentation",
+    "docket_number": "DOT-OST-2024-0001",
+    "effective_date": "2024-05-01",
+    "fr_document_number": "2024-00003",
+    "publication_date": "2024-01-13",
+    "termination_date": "",
+    "created_at": "2024-01-13T09:15:00Z",
+    "view_count": 67
+  },
+  {
+    "id": 4,
+    "title": "Test Document with Status",
+    "abstract": "Test abstract",
+    "content": "Test content",
+    "type": "rule",
+    "status": "published",
+    "agency_id": "1",
+    "agency": "Environmental Protection Agency",
+    "category_ids": [
+      "1"
+    ],
+    "accepts_comments": true,
+    "comment_due_date": "2025-08-08",
+    "comment_instructions": "Test instructions",
+    "docket_number": "TEST-001",
+    "effective_date": "2025-07-07",
+    "fr_document_number": "2025-0001",
+    "publication_date": "2025-06-28",
+    "termination_date": "",
+    "created_at": "2025-06-28T22:29:51+08:00",
+    "view_count": 0
+  }
+]

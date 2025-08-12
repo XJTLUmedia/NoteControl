@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Environmental Protection Agency",
+    "short_name": "EPA"
+  },
+  {
+    "id": 2,
+    "name": "Department of Health",
+    "short_name": "DOH"
+  },
+  {
+    "id": 3,
+    "name": "Department of Transportation",
+    "short_name": "DOT"
+  }
+]
